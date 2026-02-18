@@ -74,4 +74,4 @@ Le projet suit une **architecture modulaire** :
 
 ## 🔄 Version Python
 
-Une version équivalente de ce projet existe en Python : [jeux-console-python](https://github.com/VicoKev/jeux-console-python)
+Une version équivalente de ce projet existe en Python : [python-guess-hangman](https://github.com/VicoKev/python-guess-hangman)
